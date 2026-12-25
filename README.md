@@ -7,6 +7,16 @@
 
 > **HRI-BloomBench-24** is a large-scale NLP benchmark of 204,000 template-generated sentences for fine-grained cognitive complexity classification in Human-Robot Interaction (HRI) contexts, grounded in Bloom's Revised Taxonomy.
 
+> **Note on dataset versions.** This repository holds two versions of the dataset.
+> The **June 2026 version** (`HRI_BloomBench24_Dataset.zip`, repository root) is the one
+> the accompanying paper's **model results** come from: `HRI_BloomBench24_Benchmark.ipynb`
+> deduplicates it to 192,949 unique sentences in 284 verb x KD groups and uses a
+> 156,229 / 36,720 group split (the CSV's `split` column below is a different split).
+> The paper's **description of the dataset and split** (204,000 unique sentences,
+> 205 groups, 162,340 / 41,660) matches the **May 2026 version** in
+> [`may-2026-version/`](may-2026-version/), on which every model scores about 100%.
+> See that folder's README for details and the exact May split.
+
 ---
 
 ## Table of Contents
