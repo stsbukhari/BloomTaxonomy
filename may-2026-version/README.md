@@ -20,8 +20,8 @@ The accompanying paper's **description of the dataset and its split** (204,000
 unique sentences, 205 verb x knowledge-dimension groups, 162,340 / 41,660 split)
 matches **this May version**.
 
-The paper's **reported model results** (for example DistilBERT at 71.15%
-accuracy) come from the **June version** at the repository root, run with
+The paper's **reported model results** (for example DistilBERT at 73.97% accuracy and
+71.15% macro-F1) come from the **June version** at the repository root, run with
 `HRI_BloomBench24_Benchmark.ipynb` on its 156,229 / 36,720 split.
 
 On this May version every model scores about 100%. The authors' original May runs
